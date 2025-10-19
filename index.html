@@ -3,41 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animated Logo Page</title>
+    <title>IONLAB - Blockchain Consulting & Development Services</title>
+    <meta name="description" content="Professional blockchain consulting services specializing in backend engineering, smart contract development, protocol risk assessment, and Ethereum staking. Expert team with Go, Python, and Solidity expertise.">
+    <meta name="keywords" content="blockchain consulting, smart contract development, Solidity, Go, Python, Ethereum staking, protocol risk assessment, backend engineering, blockchain professionals, DeFi, NFTs, DAOs, Web3">
+    <meta name="author" content="IONLAB">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ionlab.io/">
+    <meta property="og:title" content="IONLAB - Blockchain Consulting & Development Services">
+    <meta property="og:description" content="Professional blockchain consulting services specializing in backend engineering, smart contract development, protocol risk assessment, and Ethereum staking.">
+    <meta property="og:site_name" content="IONLAB">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:url" content="https://ionlab.io/">
+    <meta property="twitter:title" content="IONLAB - Blockchain Consulting & Development Services">
+    <meta property="twitter:description" content="Professional blockchain consulting services specializing in backend engineering, smart contract development, protocol risk assessment, and Ethereum staking.">
     <link rel="stylesheet" href="./style.css">
     <link rel="icon" href="./favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@200..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "ION LAB",
+        "description": "Professional blockchain consulting services specializing in backend engineering, smart contract development, protocol risk assessment, and Ethereum staking.",
+        "url": "https://ionlab.io/",
+        "logo": "https://ionlab.io/favicon.ico",
+        "sameAs": [
+            "https://twitter.com/exaparsec",
+            "https://t.me/Exaparsec"
+        ],
+        "service": [
+            {
+                "@type": "Service",
+                "name": "Backend Engineering",
+                "description": "Go and Python backend development services"
+            },
+            {
+                "@type": "Service", 
+                "name": "Smart Contract Development",
+                "description": "Solidity smart contract development and auditing"
+            },
+            {
+                "@type": "Service",
+                "name": "Protocol Risk Assessment", 
+                "description": "Blockchain protocol security and risk analysis"
+            },
+            {
+                "@type": "Service",
+                "name": "Ethereum Staking",
+                "description": "Ethereum staking and validator services"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
 <div class="container">
-    <div class="left">
-        <div class="title">
-            <a>I O N L A B</a>
-        </div>
-        <div class="logo">
+    <header class="left">
+        <h1 class="title">
+            <a aria-label="IONLAB Home">I O N L A B</a>
+        </h1>
+        <div class="logo" role="img" aria-label="IONLAB animated logo with orbiting spheres">
             <div class="orbit">
                 <div class="small-sphere"></div>
             </div>
             <div class="large-sphere"></div>
         </div>
-    </div>
-    <div class="separator"></div>
-    <div class="right">
-        <div class="content">
-            <p>We are blockchain professionals.<br><br><br></p>
-            <p>Consulting services offered in the following areas:</p>
-            <p>- Backend Engineering (Go, Python)</p>
-            <p>- Smart Contract Development (Solidity)</p>
-            <p>- Protocol risk assessment</p>
-            <p>- Ethereum staking</p>
-        </div>
-        <br><br>
-        <div class="social-links">
-            <a href="https://twitter.com/exaparsec" target="_blank" rel="noopener noreferrer">Twitter</a>
-            <a href="https://t.me/Exaparsec" target="_blank" rel="noopener noreferrer">Telegram</a>
-        </div>
+    </header>
+    <div class="separator" role="separator" aria-hidden="true"></div>
+    <main class="right">
+        <section class="content">
+            <a>We are blockchain professionals.</a>
+            <a>Consulting services offered in the following areas:</a>
+            <ul>
+                <li>Backend Engineering (Go, Python)</li>
+                <li>Smart Contract Development (Solidity)</li>
+                <li>Protocol risk assessment</li>
+                <li>Ethereum staking</li>
+            </ul>
+            <br>
+            <p>Contact us on <a class="social-link" href="https://twitter.com/exaparsec" target="_blank" rel="noopener noreferrer">Twitter</a> and <a class="social-link" href="https://t.me/Exaparsec" target="_blank" rel="noopener noreferrer">Telegram</a></a></p>
+        </section>
     </div>
 </div>
 </body>

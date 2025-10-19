@@ -16,12 +16,20 @@ body {
     height: 80%;
 }
 
-.left, .right {
+.left {
     flex: 1;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+
+.right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-left: 70px;
 }
 
 .content {
@@ -98,4 +106,84 @@ body {
 
 .social-links a:hover {
     text-decoration: underline;
+    color: white;
+}
+
+.social-link {
+    color: white;
+    text-decoration: underline;
+    margin: 0 5px;
+}
+
+.social-link:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        padding: 20px;
+    }
+    
+    .separator {
+        display: none;
+    }
+    
+    .left {
+        margin-top: 100px;
+        flex: none;
+        margin-bottom: 40px;
+        width: 100%;
+    }
+    
+    .right {
+        flex: none;
+        margin-left: 0;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .orbit {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .title {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .logo {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .orbit {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .title {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    
+    .content {
+        padding-top: 20px;
+    }
 }
